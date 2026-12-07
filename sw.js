@@ -5,7 +5,7 @@
 // старый кэш, и со следующего захода человек видит свежий сайт.
 // Чтобы выключить кэш насовсем, положите сюда тот же «самоубийца», что
 // лежит в flutter_service_worker.js.
-var CACHE = 'qqfit-site-9498804a63';
+var CACHE = 'qqfit-site-ee3be552e5';
 
 self.addEventListener('install', function () { self.skipWaiting(); });
 
